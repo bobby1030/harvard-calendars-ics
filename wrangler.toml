@@ -1,0 +1,7 @@
+name = "harvard-calendars-ics"
+main = "src/index.js"
+compatibility_date = "2026-08-23"
+
+[browser]
+binding = "MYBROWSER"
+remote = true
